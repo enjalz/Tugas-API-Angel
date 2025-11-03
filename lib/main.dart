@@ -1,8 +1,9 @@
-// Pastikan Anda telah menambahkan 'http: ^1.2.1' ke pubspec.yaml
+// Angel Fransisca Wijaya
+// 825230065
+
 import 'package:flutter/material.dart';
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-// import 'dart:math'; // Dibuang
 
 void main() {
   runApp(const MyApp());
